@@ -20,7 +20,7 @@ export const CAPABILITIES = [
   {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLf_Wl8dgAMxbcUMwY3Le210yNBPG4eiy6O0Qf9IKd5Q&s=10",text:"AI & Data"},
    {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHVFyUf_xwd0ZqEGHhaGBGzwChdwwOf0bfbIWJmD5v2Q&s=10",text:"Marketing & Growth"}, 
    {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTU0WcTfi3teBWtL_VKcHIKDKenmNN_9NuN-YC84Icw&s=10",text:"Cloud, Security & Operations"},
-  {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIRNlPS3Y23a_pAoNeAHPwMupCqGYTVwr90Aozdrgc5w&s=10",text:"Strategy & Experience"},
+  {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLf_Wl8dgAMxbcUMwY3Le210yNBPG4eiy6O0Qf9IKd5Q&s=10",text:"Strategy & Experience"},
    {img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEXXQyopnBbGg0mr2necT5XRXjbQ6vF6psL9aZVOuVPQ&s=10",text:"Web Design & Development"}, {img:"",text:"Mobile & Applications"},
 ];
 
