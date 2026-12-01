@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-black font-sans text-white antialiased;
+    overflow-x: hidden;
+  }
+  :focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+}
+
+/* ---------- Custom effects (too complex for utilities) ---------- */
+@layer components {
+  /* Animated underline for nav links */
+  .nav-link {
+    @apply relative inline-block py-1 text-[15px] font-normal text-white/90 transition-all duration-300 hover:-translate-y-0.5 hover:text-white;
+  }
+  .nav-link::after {
+    content: "";
+    @apply absolute bottom-0 left-0 h-px w-full origin-left scale-x-0 bg-white transition-transform duration-300 ease-out;
+  }
+  .nav-link:hover::after {
+    @apply scale-x-100;
+  }
+
+  /* Hero overlay: dark translucent gradient + vignette */
+  .hero-overlay {
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.25));
+  }
+  .hero-vignette {
+    background: radial-gradient(
+      ellipse at center,
+      rgba(0, 0, 0, 0) 45%,
+      rgba(0, 0, 0, 0.55) 100%
+    );
+  }
+
+  /* Reveal mask for line-by-line headline */
+  .line-mask {
+    @apply block overflow-hidden pb-[0.12em];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-slowZoom { animation: none !important; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
